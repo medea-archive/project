@@ -5,7 +5,7 @@ permalink: /about.html
 credits: false
 about-featured-image: sarco01
 position: top
-padding: 150px
+padding: 140px
 --- 
 #### __About the Collection__
 *work in progress*
