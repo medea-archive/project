@@ -8,12 +8,11 @@
 # URL VARIABLES
 #
 # site domain, full URL to the production location of your collection
-url: https://sonukaur15.github.io
+url: https://medea-archive.github.io
 # path to location on the domain if necessary e.g. /digital/hjccc
-baseurl: /medea-archive
+baseurl: /home
 # location of code, the full url to your github repository
-source-code: https://github.com/sonukaur15/medea-archive
-
+source-code: https://github.com/medea-archive/home
 
 ##########
 # SITE SETTINGS
@@ -28,7 +27,7 @@ description: "The Roman Medea is a digitally curated and archived collection of 
 # keywords, a short list of subjects describing the collection, separated by semicolon, to appear in rich markup
 keywords: classics; rome; medea
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
-author: SonuKaur
+author: Sonu Kaur
 
 ##########
 # COLLECTION SETTINGS
