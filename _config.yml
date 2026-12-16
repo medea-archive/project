@@ -10,9 +10,9 @@
 # site domain, full URL to the production location of your collection
 url: https://medea-archive.github.io
 # path to location on the domain if necessary e.g. /digital/hjccc
-baseurl: /home
+baseurl: /project
 # location of code, the full url to your github repository
-source-code: https://github.com/medea-archive/home
+source-code: https://github.com/medea-archive/project
 
 ##########
 # SITE SETTINGS
