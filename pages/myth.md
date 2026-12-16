@@ -32,4 +32,4 @@ Corinth
 - Medea flies away in a golden chariot sent by Helios
 {% include feature/image.html objectid="calyx01_front" width="50" caption="Calyx-krater of Medea fleeing from Corinth" %}
 
-{% include feature/button.html text="Continue to 'Medea in Domestic Spaces'" link="https://sonukaur15.github.io/medea-archive/domestic.html" color="primary" %}
+{% include feature/button.html text="Continue to 'Medea in Domestic Spaces'" link="https://medea-archive.github.io/project/domestic.html" color="primary" %}

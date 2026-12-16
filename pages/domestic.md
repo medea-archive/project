@@ -22,4 +22,4 @@ permalink: /domestic.html
 
 {% include feature/image.html objectid="fresco04" width="25" caption="Painting from Herculaneum" %}
 
-{% include feature/button.html text="Continue to 'Medea on the Sarcophagus'" link="https://sonukaur15.github.io/medea-archive/sarcophagus.html" color="primary" %}
+{% include feature/button.html text="Continue to 'Medea on the Sarcophagus'" link="https://medea-archive.github.io/project/sarcophagus.html" color="primary" %}
