@@ -4,7 +4,7 @@ layout: about
 permalink: /biblio.html
 toc: false
 ---
-### Scholarly Sources & Further Reading
+##### __Scholarly Sources & Further Reading__
 - Hall, Edith. *Medea: A Life.* Yale University Press (2026): ISBN 978-0-300-27072-3
 - Gessert, Genevieve. "Myth as Consolatio: Medea on Roman Sarcophagi." *Greece & Rome* 51, no. 2 (2004): 217-49.
 - Platt, Verity. "Framing the Dead on Roman Sarcophagi." *RES: Anthropology and Aesthetics*, no. 61/62 (2012): 213-27.
@@ -15,7 +15,7 @@ toc: false
 - Crane, Gregory. "Greco-Roman Studies in a Digital Age." *Daedalus* 145, no. 2 (2016): 127-33.
 - McManus, Barbara F., and Carl A. Rubino. "Classics and Internet Technology." *The American Journal of Philology* 124, no. 4 (2003): 601-8. 
 
-### Ancient Sources
+##### __Ancient Sources__
 - Euripides, *Medea*
 - Herodotus, *Histories* I and VII
 - Hesiod, *Theogony*
